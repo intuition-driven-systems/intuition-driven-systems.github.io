@@ -3,3 +3,4 @@ nav a.lang{border:1px solid #36bfb1;border-radius:999px;padding:2px 12px;font-si
 nav a.lang:hover{background:#123b3b;color:#39dfcd}
 .button.off{opacity:.6;cursor:default}
 footer .off{opacity:.7}
+.banner{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 20px}
